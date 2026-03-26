@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Anushka ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+        }
+        .container {
+            margin-top: 50px;
+        }
+        h1 {
+            font-size: 40px;
+        }
+        p {
+            font-size: 22px;
+        }
+        img {
+            width: 250px;
+            height: 250px;
+            border-radius: 20px;
+            margin: 20px;
+            object-fit: cover;
+            border: 3px solid white;
+        }
+        button {
+            padding: 15px 25px;
+            font-size: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        .yes {
+            background-color: #28a745;
+            color: white;
+        }
+        .no {
+            background-color: #dc3545;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Hey Anushka ❤️</h1>
+    <p>From the moment I met you, my life changed...</p>
+    
+    <!-- Replace image URL with her photos -->
+    <img src="https://via.placeholder.com/250" alt="Her Photo">
+    <img src="https://via.placeholder.com/250" alt="Her Photo">
+
+    <p>Anushka, will you be mine forever? 💍</p>
+
+    <button class="yes" onclick="yesClicked()">YES 💖</button>
+    <button class="no" onmouseover="moveButton()">NO 😅</button>
+</div>
+
+<script>
+function yesClicked() {
+    alert("Yayyy! I love you Anushka ❤️ - Prashant");
+}
+
+function moveButton() {
+    let button = document.querySelector(".no");
+    let x = Math.random() * window.innerWidth;
+    let y = Math.random() * window.innerHeight;
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
